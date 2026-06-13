@@ -1,0 +1,36 @@
+body{
+margin:0;font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#120018,#2d0036);
+color:white;text-align:center;overflow-x:hidden;
+}
+.screen{display:none;min-height:100vh;padding:40px}
+.active{display:block}
+button{
+padding:12px 24px;border:none;border-radius:25px;
+font-size:18px;cursor:pointer;margin:10px;
+}
+#puzzleGrid{
+display:grid;grid-template-columns:repeat(3,90px);
+gap:5px;justify-content:center;margin:20px auto;
+}
+.tile{
+width:90px;height:90px;
+display:flex;align-items:center;justify-content:center;
+background:#ff4da6;font-size:28px;font-weight:bold;
+border-radius:12px;cursor:pointer;
+}
+.empty{background:transparent}
+#typewriter{
+max-width:700px;margin:auto;
+font-size:22px;line-height:1.6;
+white-space:pre-wrap;
+}
+.heart{
+position:fixed;
+font-size:20px;
+animation:fall 8s linear infinite;
+}
+@keyframes fall{
+from{transform:translateY(-100px)}
+to{transform:translateY(110vh)}
+}

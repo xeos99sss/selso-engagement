@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Selso ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hearts"></div>
+
+<section id="welcome" class="screen active">
+  <h1>Hi Selso ❤️</h1>
+  <p>I made a little adventure just for you.</p>
+  <button onclick="showPuzzle()">Start</button>
+</section>
+
+<section id="puzzle" class="screen">
+  <h2>Complete the Heart Puzzle</h2>
+  <div id="puzzleGrid"></div>
+  <p>Arrange the numbers from 1 to 8.</p>
+</section>
+
+<section id="quiz" class="screen">
+  <h2>Quiz Time 💕</h2>
+  <div id="quizBox"></div>
+</section>
+
+<section id="letter" class="screen">
+  <h2>My Letter To You</h2>
+  <div id="typewriter"></div>
+  <button onclick="showProposal()">Continue ❤️</button>
+</section>
+
+<section id="proposal" class="screen">
+  <h1>💍 Selso 💍</h1>
+  <p>You solved every puzzle and answered every question.</p>
+  <h2>Will You Accept My Engagement Proposal?</h2>
+  <button onclick="accepted()">YES ❤️</button>
+  <button onclick="accepted()">OF COURSE YES ❤️</button>
+  <canvas id="fireworks"></canvas>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
